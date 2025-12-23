@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星空生成器</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ui-layer" id="ui">
+    <div id="instruction-text">收集糖果，開啟星空</div>
+    <div class="jar-wrapper" id="jar-ui">
+        <button id="launch-btn">LAUNCH</button>
+        <div class="jar-container" id="jar"></div>
+    </div>
+    
+    <!-- 新增按鈕容器 -->
+    <div class="end-controls">
+        <button id="save-btn">SAVE</button>
+        <button id="restart-btn">RESTART</button>
+    </div>
+</div>
+
+<canvas id="main-canvas"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
